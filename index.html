@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic-Tac-Toe vs Unbeatable Bot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Tic-Tac-Toe</h1>
+    <p class="subtitle">You (X) vs Bot (O) — the bot plays optimally</p>
+
+    <div class="controls starter-controls">
+      <label for="starterSelect">Who starts?</label>
+      <select id="starterSelect">
+        <option value="human">You</option>
+        <option value="bot">Bot</option>
+      </select>
+    </div>
+
+    <div class="status" id="status">Your turn</div>
+
+    <div class="board" id="board">
+      <button class="cell" data-index="0"></button>
+      <button class="cell" data-index="1"></button>
+      <button class="cell" data-index="2"></button>
+      <button class="cell" data-index="3"></button>
+      <button class="cell" data-index="4"></button>
+      <button class="cell" data-index="5"></button>
+      <button class="cell" data-index="6"></button>
+      <button class="cell" data-index="7"></button>
+      <button class="cell" data-index="8"></button>
+    </div>
+
+    <div class="controls">
+      <button id="resetBtn">New Game</button>
+    </div>
+
+    <div class="score" id="score">Wins: 0 &nbsp;|&nbsp; Losses: 0 &nbsp;|&nbsp; Draws: 0</div>
+  </main>
+
+  <script src="game-logic.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
